@@ -49,9 +49,52 @@ main{
     color: white;
     }
 
+    .values{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    background: #335351;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+    font-size: 0.95rem
+}
+
     /* Règle responsive */
+/* ECRANS TRES LARGES  */
 @media(min-width: 1200px){
     body{
         font-size: 1.05rem;
+    }
+}
+
+/* Tablettes paysages (max 992px)*/
+
+@media(max-width: 992px){
+    .nav-links a:hover{
+    color: #a88e64;
+    }
+
+}
+
+/* Tablette portrait 
+(max 768px)*/
+
+@media(max-width: 768px){
+    .nav-links a:hover{
+    color: #32494e;
+
+    }
+
+}
+
+/* Mobiles (MAX(567px))
+    -Marges réduites
+    -taille de texte légerement diminuée
+    -Eléments mis en colonne partout
+    -cacher la photo */
+@media(max-width:576px){
+    .nav-links a:hover{
+    color: #dbd6ce;
     }
 }
