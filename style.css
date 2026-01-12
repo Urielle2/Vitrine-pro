@@ -38,3 +38,20 @@ header, footer{
 .nav-links a:hover{
 color: #f39c12;
 }
+main{
+    height: 100vh;
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #3d3f33;
+    color: white;
+    }
+
+    /* Règle responsive */
+@media(min-width: 1200px){
+    body{
+        font-size: 1.05rem;
+    }
+}
