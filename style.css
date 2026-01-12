@@ -1,0 +1,40 @@
+body{
+    font-family: "poppins",sans-serif;
+    color: #333;
+    line-height:1.6;
+}
+/* reset normale */
+ 
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    /* herite de la couleur du texte parent */
+    color: inherit;
+ 
+}
+/* header */
+header, footer{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+    /* ragoute une ombre legere prodfondeur */
+    box-shadow: 0  2px  5px rgb(0,0,0.2);
+    background-color: #2c3e50 ;
+}
+/* liste des liens de navigatrion */
+.nav-links{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+.nav-links a:hover{
+color: #f39c12;
+}
